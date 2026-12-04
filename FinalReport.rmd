@@ -63,10 +63,13 @@ barchartGC(~ treatment + infected,
            xlab = "Treatment",
            ylab = "Percentage")
 ```
-           
+
+#### All Participants Description
+
+The proportional bar graph demonstrates that participants who received triUmpsal had a slightly lower infection rate than those who received the placebo. This suggests that triUmpsal may be effective among the overall population.           
+
 
 #### Females
-
 ```{r}
 barchartGC(~ treatment + infected,
            data = females,
@@ -76,8 +79,12 @@ barchartGC(~ treatment + infected,
            ylab = "Percentage")
 ```
 
-#### Males
+#### Females Description
 
+The proportional bar graph demonstrates that females who received triUmpsal had a slightly higher infection rate than those who received the placebo. Therefore, the graphical evidence does not support the effectiveness of triUmpsal among females.
+
+
+#### Males
 ```{r}
 barchartGC(~ treatment + infected,
            data = males,
@@ -86,6 +93,11 @@ barchartGC(~ treatment + infected,
            xlab = "Treatment",
            ylab = "Percentage")
 ```
+
+#### Males Description
+
+The proportional bar graph demonstrates that males who received triUmpsal had a noticeably lower infection rate than those who received the placebo. This suggests that triUmpsal may be effective among males.
+
 
 #### Drug Users
 
@@ -97,6 +109,10 @@ barchartGC(~ treatment + infected,
            xlab = "Treatment",
            ylab = "Percentage")
 ```
+#### Drug Users Description
+
+The proportional bar graph demonstrates that drug users who received triUmpsal had a noticeably lower infection rate than those who received the placebo. This suggests a possible association between treatment received and infection status and provides preliminary evidence of the drug's effectiveness among drug users.
+
 
 #### LGBTQ Participants
 
@@ -109,7 +125,13 @@ barchartGC(~ treatment + infected,
            ylab = "Percentage")
 ```
 
+#### LGBTQ Participants Description 
 
+The proportional bar graph demonstrates that participants classified as gay who received triUmpsal had a higher infection rate than those who received the placebo. Therefore, the graphical evidence does not support the effectiveness of triUmpsal within this subpopulation.
+
+#### Summary of Graphical Findings
+
+Although the graphical results suggest an association between treatment received and infection status, further inferential analysis is necessary to determine whether these differences are statistically significant.
 
 ### Numerical Descriptive Results
 
