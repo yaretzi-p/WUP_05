@@ -109,6 +109,7 @@ barchartGC(~ treatment + infected,
            xlab = "Treatment",
            ylab = "Percentage")
 ```
+
 #### Drug Users Description
 
 The proportional bar graph demonstrates that drug users who received triUmpsal had a noticeably lower infection rate than those who received the placebo. This suggests a possible association between treatment received and infection status and provides preliminary evidence of the drug's effectiveness among drug users.
@@ -137,6 +138,63 @@ Although the graphical results suggest an association between treatment received
 
 <!--Numerical results go here. Use the numerical results to describe the patterns if any that exist in the data as focused toward the research question!-->
 
+#### All Participants
+
+```{r}
+table_all <- xtabs(~ treatment + infected, data = triUmp)
+table_all
+rowPerc(table_all)
+```
+#### All Participants Description
+
+Of the participants who received triUmpsal, 423 had the recorded AIDS outcome, representing 3.99% of the treatment group. In comparison, 612 participants who received the placebo had this outcome, representing 5.49% of the placebo group. The difference of 1.50 percentage points provides preliminary evidence of the drug's effectiveness among the overall population.
+
+#### Females
+
+```{r}
+table_females <- xtabs(~ treatment + infected, data = females)
+table_females
+rowPerc(table_females)
+```
+#### Females Description
+
+Among females who received triUmpsal, 210 had the recorded AIDS outcome, representing 3.69% of the treatment group. In comparison, 147 females who received the placebo had this outcome, representing 2.42%. The outcome rate was 1.27 percentage points higher among females who received the drug. Therefore, the numerical evidence does not support the effectiveness of triUmpsal among females.
+
+#### Males
+
+```{r}
+table_males <- xtabs(~ treatment + infected, data = males)
+table_males
+rowPerc(table_males)
+```
+#### Males Description
+
+Among males who received triUmpsal, 213 had the recorded AIDS outcome, representing 4.35% of the treatment group. In comparison, 465 males who received the placebo had this outcome, representing 9.16%. The difference of 4.81 percentage points suggests that triUmpsal may be effective among males.
+
+#### Drug Users
+
+```{r}
+table_drugusers <- xtabs(~ treatment + infected, data = drugusers)
+table_drugusers
+rowPerc(table_drugusers)
+```
+#### Drug Users Description
+
+Among drug users who received triUmpsal, 34 had the recorded AIDS outcome, representing 2.89% of the treatment group. In comparison, 106 drug users who received the placebo had this outcome, representing 7.77%. The difference of 4.88 percentage points provides preliminary evidence of the drug's effectiveness among drug users.
+
+#### LGBTQ Participants
+
+```{r}
+table_lgbtq <- xtabs(~ treatment + infected, data = lgbtq)
+table_lgbtq
+rowPerc(table_lgbtq)
+```
+#### LGBTQ Participants Description
+
+Among participants classified as gay who received triUmpsal, 76 had the recorded AIDS outcome, representing 7.02% of the treatment group. In comparison, 29 participants who received the placebo had this outcome, representing 2.70%. The outcome rate was 4.32 percentage points higher among participants who received the drug. Therefore, the numerical evidence does not support the effectiveness of triUmpsal within this subpopulation.
+
+#### Summary of Numerical Findings
+The numerical results reinforce the patterns observed in the graphical analysis. TriUmpsal appears to be effective among the overall population, males, and drug users. However, females and participants classified as gay demonstrated higher outcome rates when receiving the drug. Further inferential analysis is necessary to determine whether these differences are statistically significant.
 ## Inferential Results
 
 <!--State hypothesis clearly.  Make sure your discussion of the inferential test covers all the aspects that the test output produces, such as test statistic, p-value etc.  Make a decision about the null hypothesis, explain the assumptions on which the selected test/procedure was based, and why the chosen procedure satisfys the assumptions and is appropriate to answer the research question!-->
