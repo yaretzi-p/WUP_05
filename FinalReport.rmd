@@ -31,6 +31,12 @@ These hypotheses will be tested separately for each of the five populations.
 
 <!--Decide on your methods:  use "variable analysis" or other appropriate descriptors.  Make sure to choose at least one graphical method and at least one numerical method. Discuss what data manipulations may be needed for example subsetting or other binning procedures and what sort of graphical displays and inferential tools will be used!-->
 
+This study will utilize categorical-to-categorical bivariate analysis to examine the relationship between treatment received and infection status. The explanatory variable is the treatment received, while the response variable is the infection status of participants.
+
+The filter() function from the dplyr package will be used to obtain the appropriate subpopulations. Proportional bar graphs will be used to visually compare infection rates, while contingency tables and conditional proportions will be used to numerically describe the relationship between the two variables.
+
+A chi-square test of independence will be conducted for each population to determine whether there is a statistically significant association between treatment received and infection status. A significance level of 0.05 will be used to determine whether the null hypothesis should be rejected.
+
 # Results
 
 <!--Divide this section into two sub-sections:  One for your descriptive  results and one for your inferential results.!-->
