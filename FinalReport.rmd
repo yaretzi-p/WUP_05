@@ -1,5 +1,5 @@
 ---
-title: "Aides Drug"
+title: "AIDS Drug"
 author: "Yaretzi Padilla"
 date: "Fall 2026"
 output: html_document
@@ -17,7 +17,7 @@ triUmp <-read.csv(file="triUmpsal.csv",header=TRUE)
 
 A new  preventative aides drug (triUmpsal) is under test in clinical trials. Consider only the females, does this drug seem effective?  Hint - use dplyr to obtain that subpopulation with the filter command.
 
-The purpose of this study is to determine the effectiveness of a new preventative drug, triUmpsal, in reducing the likelihood of HIV infection. The data were obtained from a clinical trial consisting of 21,743 participants who received either the preventative drug or a placebo. The dataset contains information regarding treatment, infection status, gender, sexual orientation, and drug use.
+The purpose of this study is to determine the effectiveness of a new preventative drug, triUmpsal, in reducing the likelihood of devloping AIDS. The data were obtained from a clinical trial consisting of 21,743 participants who received either the preventative drug or a placebo. The dataset contains information regarding treatment, infection status, gender, sexual orientation, and drug use.
 
 This study will examine whether there is an association between the treatment received and the infection status of participants. In addition to evaluating the effectiveness of the drug among all participants, this study will separately examine females, males, drug users, and LGBTQ participants as classified in the dataset.
 
@@ -29,11 +29,11 @@ These hypotheses will be tested separately for each of the five populations.
 
 # Methods
 
-<!--Decide on your methods:  use "variable analysis" or other appropriate descriptors.  Make sure to choose at least one graphical method and at least one numerical method. Discuss what data manipulations may be needed for example subsetting or other binning procedures and what sort of graphical displays and inferential tools will be used!-->
-
 This study will utilize categorical-to-categorical bivariate analysis to examine the relationship between treatment received and infection status. The explanatory variable is the treatment received, while the response variable is the infection status of participants.
 
-The filter() function from the dplyr package will be used to obtain the appropriate subpopulations. Proportional bar graphs will be used to visually compare infection rates, while contingency tables and conditional proportions will be used to numerically describe the relationship between the two variables.
+The `filter()` function from the dplyr package will be used to obtain the appropriate subpopulations. The LGBTQ subpopulation will be obtained by filtering participants classified as "gay" under the LGBTQ variable in the dataset.
+
+Proportional bar graphs will be used to visually compare infection rates, while contingency tables and conditional proportions will be used to numerically describe the relationship between the two variables.
 
 A chi-square test of independence will be conducted for each population to determine whether there is a statistically significant association between treatment received and infection status. A significance level of 0.05 will be used to determine whether the null hypothesis should be rejected.
 
@@ -271,3 +271,13 @@ The inferential results reinforce the findings obtained through the graphical an
 # Discussion and Conclusion
 
 <!--Discussion and conclusion here.  If you found a relationship be sure to consider whether the relationship occurs because one of the variavbles causes the other, or whether they perhasps are related for some other reason.  Watch the chapter 6 videos from the GeorgeTown videos collection.!-->
+
+The purpose of this study was to determine the effectiveness of triUmpsal as a preventative drug among five different populations. Through graphical, numerical, and inferential analysis, a statistically significant association between treatment received and infection status was identified in all five populations. Therefore, the null hypothesis was rejected for each population.
+
+The overall population, males, and drug users demonstrated lower infection rates among participants who received triUmpsal compared to those who received the placebo. However, the opposite pattern was observed among females and LGBTQ participants classified as gay. These findings suggest that the drug may be beneficial among certain populations but not others.
+
+Regarding the original research question, 3.69% of females who received triUmpsal experienced the recorded AIDS outcome, compared to 2.42% of females who received the placebo. The p-value of 0.00007686 was below the significance level of 0.05, providing statistically significant evidence of an association between treatment received and infection status. However, the higher rate among females who received the drug does not support its effectiveness in this population.
+
+One limitation of this study is that the subpopulations may overlap, and other factors that could influence infection status were not accounted for. Additionally, separate chi-square tests do not establish whether treatment effectiveness differs significantly between populations. Further research should be conducted to better understand the differences observed.
+
+In conclusion, although triUmpsal demonstrates promising results among certain populations, the statistical evidence does not support its effectiveness as a preventative drug among females.
