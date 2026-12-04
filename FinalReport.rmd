@@ -195,10 +195,78 @@ Among participants classified as gay who received triUmpsal, 76 had the recorded
 
 #### Summary of Numerical Findings
 The numerical results reinforce the patterns observed in the graphical analysis. TriUmpsal appears to be effective among the overall population, males, and drug users. However, females and participants classified as gay demonstrated higher outcome rates when receiving the drug. Further inferential analysis is necessary to determine whether these differences are statistically significant.
+
 ## Inferential Results
 
 <!--State hypothesis clearly.  Make sure your discussion of the inferential test covers all the aspects that the test output produces, such as test statistic, p-value etc.  Make a decision about the null hypothesis, explain the assumptions on which the selected test/procedure was based, and why the chosen procedure satisfys the assumptions and is appropriate to answer the research question!-->
 
+#### All Participants
+
+```{r}
+test_all <- chisq.test(table_all)
+test_all
+test_all$expected
+```
+
+#### All Participants Interpretation
+
+The chi-square test produced a test statistic of 26.41 and a p-value of 2.761e-07. Since the p-value is less than the significance level of 0.05, the null hypothesis is rejected. There is statistically significant evidence of an association between treatment received and infection status. Participants who received triUmpsal demonstrated a lower outcome rate than those who received the placebo, supporting the effectiveness of the drug among the overall population.
+
+#### Females
+
+```{r}
+test_females <- chisq.test(table_females)
+test_females
+test_females$expected
+```
+
+#### Females Interpretation
+
+The chi-square test produced a test statistic of 15.634 and a p-value of 7.686e-05. Since the p-value is less than 0.05, the null hypothesis is rejected. Although there is a statistically significant association between treatment received and infection status, females who received triUmpsal demonstrated a higher outcome rate than those who received the placebo. Therefore, the inferential results do not support the effectiveness of the drug among females.
+
+#### Males
+
+```{r}
+test_males <- chisq.test(table_males)
+test_males
+test_males$expected
+```
+
+#### Males Interpretation
+
+The chi-square test produced a test statistic of 90.194 and a p-value of less than 2.2e-16. Since the p-value is less than 0.05, the null hypothesis is rejected. There is statistically significant evidence of an association between treatment received and infection status. Males who received triUmpsal demonstrated a lower outcome rate than those who received the placebo, supporting the effectiveness of the drug among males.
+
+#### Drug Users
+
+```{r}
+test_drugusers <- chisq.test(table_drugusers)
+test_drugusers
+test_drugusers$expected
+```
+
+#### Drug Users Interpretation
+
+The chi-square test produced a test statistic of 27.955 and a p-value of 1.242e-07. Since the p-value is less than 0.05, the null hypothesis is rejected. There is statistically significant evidence of an association between treatment received and infection status. Drug users who received triUmpsal demonstrated a lower outcome rate than those who received the placebo, supporting the effectiveness of the drug within this subpopulation.
+
+#### LGBTQ Participants
+
+```{r}
+test_lgbtq <- chisq.test(table_lgbtq)
+test_lgbtq
+test_lgbtq$expected
+```
+
+#### LGTBQ Participants Interpretation
+
+The chi-square test produced a test statistic of 20.826 and a p-value of 5.029e-06. Since the p-value is less than 0.05, the null hypothesis is rejected. However, participants classified as gay who received triUmpsal demonstrated a higher outcome rate than those who received the placebo. Therefore, despite the statistically significant association, the results do not support the effectiveness of the drug within this subpopulation.
+
+#### Assumptions of the Chi-Square Test
+
+The chi-square test of independence requires two categorical variables, independent observations, and sufficiently large expected cell frequencies. All five populations satisfy the expected frequency requirement because every expected cell count exceeds five. Assuming that each participant represents an independent observation, the chi-square test is appropriate for this analysis.
+
+#### Summary of Inferential Findings
+
+The inferential results reinforce the findings obtained through the graphical and numerical analyses. All five populations produced p-values below the significance level of 0.05, resulting in the rejection of the null hypothesis for each population. However, statistical significance does not necessarily indicate the effectiveness of the drug. The results support the effectiveness of triUmpsal among the overall population, males, and drug users, while the results for females and participants classified as gay do not support its effectiveness.
 
 # Discussion and Conclusion
 
