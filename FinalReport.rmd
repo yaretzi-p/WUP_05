@@ -1,7 +1,7 @@
 ---
 title: "Aides Drug"
-author: "Put your name here!"
-date: "put the date here"
+author: "Yaretzi Padilla"
+date: "Fall 2026"
 output: html_document
 ---
 
@@ -16,6 +16,16 @@ triUmp <-read.csv(file="triUmpsal.csv",header=TRUE)
 <!--In this section you explain what you are trying to show.  Where did the data come from?  What is the research or other question you are trying to answer?.  If you skimp in this section expect to be marked down in your grade. Paint a picture of the project a couple of paragraphs is expected!-->
 
 A new  preventative aides drug (triUmpsal) is under test in clinical trials. Consider only the females, does this drug seem effective?  Hint - use dplyr to obtain that subpopulation with the filter command.
+
+The purpose of this study is to determine the effectiveness of a new preventative drug, triUmpsal, in reducing the likelihood of HIV infection. The data were obtained from a clinical trial consisting of 21,743 participants who received either the preventative drug or a placebo. The dataset contains information regarding treatment, infection status, gender, sexual orientation, and drug use.
+
+This study will examine whether there is an association between the treatment received and the infection status of participants. In addition to evaluating the effectiveness of the drug among all participants, this study will separately examine females, males, drug users, and LGBTQ participants as classified in the dataset.
+
+**Null Hypothesis (H₀):** There is no association between the treatment received and infection status. The proportion of infected participants is the same among those who received triUmpsal and those who received the placebo.
+
+**Alternative Hypothesis (Hₐ):** There is an association between the treatment received and infection status. The proportion of infected participants differs between those who received triUmpsal and those who received the placebo.
+
+These hypotheses will be tested separately for each of the five populations.
 
 # Methods
 
